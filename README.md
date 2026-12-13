@@ -1,7 +1,9 @@
 Bu proje, 2024-2025-2026 Satış veri setinin SQL veritabanına aktarılması ve sorgular kullanılarak analiz edilmesini kapsamaktadır.
 
 Müşteriler; Müşteri ID, Müşteri Segmenti
+
 Ürünler; Ürün Alt Kategorisi, Ürün Kategorisi
+
 Satışlar; Satış ID, Sipariş ID, Tarih, Müşteri ID, Ürün Alt Kategorisi, Bölge, Satış Kanalı, Ödeme Yöntemi, Adet, Maliyet, Toplam Satış, Toplam Kâr
 
 Satış ve Kârlılık; Yıllar, Çeyreklikler, Çeyreklik Büyüme ve Karşılaştırma bazında analiz edilmiştir.
